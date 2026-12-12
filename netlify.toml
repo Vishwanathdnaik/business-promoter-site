@@ -3,6 +3,16 @@
   command = ""
 
 [[redirects]]
+  from = "/robots.txt"
+  to = "/public/robots.txt"
+  status = 200
+
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "/public/sitemap.xml"
+  status = 200
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
