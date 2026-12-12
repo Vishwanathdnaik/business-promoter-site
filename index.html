@@ -3,25 +3,68 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Business Promoter — Digital Marketing OS</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet" />
+  <title>Business Promoter | Automotive Marketing & Car Upgrade Enquiries</title>
+  <meta name="description" content="Business Promoter helps automotive businesses in Bengaluru attract customers. Enquire about marketing, car detailing or upgrades on WhatsApp." />
   <style>
+*,*::before,*::after{box-sizing:border-box}h1,h2,p,ul,body{margin:0}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}button,input,select,textarea{border:0}button{background:transparent} [hidden]{display:none!important}.bg-gray-800{background:#1f2937}.bg-gray-900{background:#111827}.bg-gray-950{background:#030712}.bg-green-400{background:#4ade80}.bg-green-500{background:#22c55e}.block{display:block}.border{border:1px solid #475569}.border-gray-600{border-color:#4b5563}.border-green-400{border-color:#4ade80}.border-teal-800{border-color:#115e59}.bottom-6{bottom:1.5rem}.fixed{position:fixed}.flex{display:flex}.flex-wrap{flex-wrap:wrap}.font-bold{font-weight:700}.font-semibold{font-weight:600}.gap-3{gap:0.75rem}.gap-4{gap:1.0rem}.gap-6{gap:1.5rem}.grid{display:grid}.grid-cols-1{grid-template-columns:minmax(0,1fr)}.hover\:bg-gray-800:hover{background:#1f2937}.inline-block{display:inline-block}.items-center{align-items:center}.justify-between{justify-content:space-between}.leading-relaxed{line-height:1.65}.leading-tight{line-height:1.15}.list-disc{list-style:disc}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.mb-10{margin-bottom:2.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1.0rem}.mb-6{margin-bottom:1.5rem}@media(min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0,1fr))}}@media(min-width:768px){.md\:p-8{padding:2.0rem}}@media(min-width:768px){.md\:py-24{padding-block:6.0rem}}@media(min-width:768px){.md\:text-6xl{font-size:3.75rem}}.mt-2{margin-top:0.5rem}.mt-5{margin-top:1.25rem}.mt-8{margin-top:2.0rem}.mx-auto{margin-inline:auto}.p-3{padding:0.75rem}.p-4{padding:1.0rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.pl-5{padding-left:1.25rem}.px-4{padding-inline:1.0rem}.px-5{padding-inline:1.25rem}.py-10{padding-block:2.5rem}.py-14{padding-block:3.5rem}.py-16{padding-block:4.0rem}.py-20{padding-block:5.0rem}.py-3{padding-block:0.75rem}.py-5{padding-block:1.25rem}.py-6{padding-block:1.5rem}.relative{position:relative}.right-6{right:1.5rem}.rotate-180{transform:rotate(180deg)}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.scroll-mt-4{scroll-margin-top:1.0rem}.shadow-lg{box-shadow:0 10px 20px #0007}@media(min-width:640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0,1fr))}}.space-y-4>*+*{margin-top:1.0rem}.space-y-6>*+*{margin-top:1.5rem}.text-2xl{font-size:1.5rem}.text-3xl{font-size:1.875rem}.text-4xl{font-size:2.25rem}.text-base{font-size:1rem}.text-center{text-align:center}.text-gray-300{color:#d1d5db}.text-gray-400{color:#9ca3af}.text-gray-500{color:#6b7280}.text-gray-950{color:#030712}.text-green-200{color:#bbf7d0}.text-green-300{color:#86efac}.text-green-400{color:#4ade80}.text-left{text-align:left}.text-lg{font-size:1.125rem}.text-sm{font-size:0.875rem}.text-teal-300{color:#5eead4}.text-teal-400{color:#2dd4bf}.text-white{color:#fff}.text-xl{font-size:1.25rem}.transition{transition:all .2s}.transition-transform{transition:transform .3s}.underline{text-decoration:underline}.w-full{width:100%}.z-20{z-index:20}.fa-chevron-down::before{content:"⌄";font-style:normal}.fa-instagram::before{content:"IG";font-style:normal}.fa-facebook::before{content:"FB";font-style:normal}.fa-twitter::before{content:"X";font-style:normal}.fa-linkedin::before{content:"in";font-style:normal}.fa-telegram::before{content:"TG";font-style:normal}.fa-youtube::before{content:"YT";font-style:normal}.fa-whatsapp::before{content:"Chat";font-style:normal}
+
+    :focus-visible { outline: 2px solid #5eead4; outline-offset: 4px; }
     body {
       font-family: 'JetBrains Mono', monospace;
       background-color: #0a0f13;
       color: #cbd5e0;
       overflow-x: hidden;
     }
+    body { margin: 0; isolation: isolate; }
     #matrix {
       position: fixed;
-      top: 0;
-      left: 0;
+      inset: 0;
       width: 100%;
       height: 100%;
-      z-index: -1;
-      opacity: 0.15;
+      z-index: -2;
+      pointer-events: none;
+    }
+    .matrix-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(15rem, .65fr);
+      align-items: center;
+      gap: 2.5rem;
+      min-height: 65vh;
+    }
+    .hero-copy {
+      background: radial-gradient(ellipse at 35% 45%, #060d0a 25%, transparent 75%);
+    }
+    .matrix-title {
+      color: #edfff4;
+      text-shadow: 0 0 34px #38ff8752;
+    }
+    .matrix-panel {
+      position: relative;
+      padding: 1.5rem;
+      border: 1px solid #48dc8580;
+      border-radius: 1rem;
+      background: linear-gradient(145deg, #11241bee, #050e0deb);
+      box-shadow: .7rem 1rem 0 #0b2018, 1.3rem 1.8rem 2.5rem #020905, inset 0 0 32px #33f48012;
+      transform: perspective(850px) rotateY(-10deg) rotateX(5deg);
+    }
+    .matrix-panel a {
+      display: block;
+      border-bottom: 1px solid #48dc853d;
+      padding: .85rem 0;
+      color: #cbf9dd;
+      transition: color .2s, padding-left .2s;
+    }
+    .matrix-panel a:hover { padding-left: .5rem; color: #61ff9d; }
+    .accordion-item { background: #0b1614ed; }
+    .enquiry-action { transition: transform .2s, box-shadow .2s; }
+    .enquiry-action:hover { transform: translateY(-3px); box-shadow: 0 8px 25px #36ff8538; }
+    @media (max-width: 760px) {
+      .matrix-hero { grid-template-columns: minmax(0, 1fr); min-height: auto; gap: 1.5rem; }
+      .matrix-panel { transform: none; box-shadow: .35rem .5rem 0 #0b2018; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .enquiry-action, .matrix-panel a { transition: none; }
+      .enquiry-action:hover { transform: none; }
     }
     .glow {
       text-shadow: 0 0 8px #00ffea, 0 0 16px #00ffea;
@@ -44,27 +87,147 @@
     img:hover {
       filter: brightness(1.1) saturate(1.2);
     }
+  
+    #matrix { overflow: hidden; }
+    .matrix-stream {
+      position: absolute;
+      top: 0;
+      left: var(--column);
+      color: #27fb79;
+      white-space: pre;
+      font: 600 var(--size)/1.25 monospace;
+      text-align: center;
+      text-shadow: 0 0 8px #29f67780;
+      opacity: var(--opacity);
+      animation: matrix-fall var(--speed) linear var(--delay) infinite;
+    }
+    .matrix-stream b { color: #ddffe6; text-shadow: 0 0 9px #56ffa0; }
+
+    .matrix-digit { display: block; }
+    .matrix-digit::before {
+      content: var(--initial-digit);
+      animation: matrix-count .65s steps(1, end) var(--digit-delay) infinite;
+    }
+    @keyframes matrix-count {
+      0% { content: "0"; }
+      10% { content: "1"; }
+      20% { content: "2"; }
+      30% { content: "3"; }
+      40% { content: "4"; }
+      50% { content: "5"; }
+      60% { content: "6"; }
+      70% { content: "7"; }
+      80% { content: "8"; }
+      90% { content: "9"; }
+      100% { content: "0"; }
+    }
+
+    @keyframes matrix-fall {
+      from { transform: translateY(-100%); }
+      to { transform: translateY(100vh); }
+    }
+    .matrix-pause {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      color: #a5d9b8;
+      font-size: .8rem;
+    }
+    body:has(#matrix-pause:checked) .matrix-stream,
+    body:has(#matrix-pause:checked) .matrix-digit::before { animation-play-state: paused; }
+    @media (max-width: 600px) {
+      .matrix-stream:nth-child(2n) { display: none; }
+    }
   </style>
+
+<style>
+#bp-boot{position:fixed;inset:0;z-index:2147483647;background:#000;color:#00ff41;display:flex;align-items:center;justify-content:center;padding:24px;font:14px/1.65 "JetBrains Mono",monospace;}
+#bp-boot-lines{width:max-content;max-width:100%;}
+#bp-boot-lines p{margin:0;overflow-wrap:anywhere;}
+#bp-boot-lines p+p{margin-top:8px;}
+</style>
 </head>
 <body class="relative">
-<canvas id="matrix"></canvas>
+<div id="bp-boot"><div id="bp-boot-lines"><p>BIOS Version 4.0 - BusinessPromoterAI</p></div></div>
+<script>
+(function(){
+const screen=document.getElementById('bp-boot'), terminal=document.getElementById('bp-boot-lines');
+const lines=['Initializing System...','Detecting CPUs: 64-Core Neural Accelerator','RAM Detected: 2TB Quantum Memory','Loading Kernel: BusinessPromoterOS :: Ready','Launching Interface...'];
+let i=0; const oldOverflow=document.body.style.overflow; document.body.style.overflow='hidden';
+function finish(){screen.remove();document.body.style.overflow=oldOverflow;}
+function next(){if(i<lines.length){const p=document.createElement('p');p.textContent=lines[i++];terminal.appendChild(p);setTimeout(next,700);}else{setTimeout(finish,1000);}}
+setTimeout(next,700);
+})();
+</script>
+<noscript><style>#bp-boot{display:none}</style></noscript>
 
-<!-- Boot Screen -->
-<div id="boot" class="h-screen flex items-center justify-center bg-black z-10 relative">
-  <div class="text-green-500 terminal-lines text-sm space-y-2"></div>
+<div id="matrix" aria-hidden="true">
+  <span class="matrix-stream" style="--column:1.28%;--size:12px;--opacity:0.3;--speed:9s;--delay:-4.63s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.547s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.204s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></b></span>
+  <span class="matrix-stream" style="--column:3.85%;--size:16px;--opacity:0.46;--speed:7s;--delay:-3.44s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><b class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></b></span>
+  <span class="matrix-stream" style="--column:6.41%;--size:21px;--opacity:0.59;--speed:5s;--delay:-0.71s"><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><b class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></b></span>
+  <span class="matrix-stream" style="--column:8.97%;--size:12px;--opacity:0.3;--speed:9s;--delay:-5.00s"><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><b class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></b></span>
+  <span class="matrix-stream" style="--column:11.54%;--size:16px;--opacity:0.46;--speed:7s;--delay:-0.16s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><b class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></b></span>
+  <span class="matrix-stream" style="--column:14.10%;--size:21px;--opacity:0.59;--speed:5s;--delay:-4.51s"><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.547s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><b class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></b></span>
+  <span class="matrix-stream" style="--column:16.67%;--size:12px;--opacity:0.3;--speed:9s;--delay:-3.24s"><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></b></span>
+  <span class="matrix-stream" style="--column:19.23%;--size:16px;--opacity:0.46;--speed:7s;--delay:-6.99s"><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><b class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></b></span>
+  <span class="matrix-stream" style="--column:21.79%;--size:21px;--opacity:0.59;--speed:5s;--delay:-3.16s"><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><b class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></b></span>
+  <span class="matrix-stream" style="--column:24.36%;--size:12px;--opacity:0.3;--speed:9s;--delay:-7.46s"><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><b class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></b></span>
+  <span class="matrix-stream" style="--column:26.92%;--size:16px;--opacity:0.46;--speed:7s;--delay:-5.44s"><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><b class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></b></span>
+  <span class="matrix-stream" style="--column:29.49%;--size:21px;--opacity:0.59;--speed:5s;--delay:-1.71s"><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><b class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.204s"></b></span>
+  <span class="matrix-stream" style="--column:32.05%;--size:12px;--opacity:0.3;--speed:9s;--delay:-8.17s"><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><b class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></b></span>
+  <span class="matrix-stream" style="--column:34.62%;--size:16px;--opacity:0.46;--speed:7s;--delay:-2.66s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><b class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></b></span>
+  <span class="matrix-stream" style="--column:37.18%;--size:21px;--opacity:0.59;--speed:5s;--delay:-1.52s"><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><b class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></b></span>
+  <span class="matrix-stream" style="--column:39.74%;--size:12px;--opacity:0.3;--speed:9s;--delay:-2.86s"><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><b class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></b></span>
+  <span class="matrix-stream" style="--column:42.31%;--size:16px;--opacity:0.46;--speed:7s;--delay:-3.97s"><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><b class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></b></span>
+  <span class="matrix-stream" style="--column:44.87%;--size:21px;--opacity:0.59;--speed:5s;--delay:-3.69s"><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.547s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><b class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></b></span>
+  <span class="matrix-stream" style="--column:47.44%;--size:12px;--opacity:0.3;--speed:9s;--delay:-3.19s"><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><b class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></b></span>
+  <span class="matrix-stream" style="--column:50.00%;--size:16px;--opacity:0.46;--speed:7s;--delay:-2.37s"><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><b class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></b></span>
+  <span class="matrix-stream" style="--column:52.56%;--size:21px;--opacity:0.59;--speed:5s;--delay:-4.90s"><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.204s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><b class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></b></span>
+  <span class="matrix-stream" style="--column:55.13%;--size:12px;--opacity:0.3;--speed:9s;--delay:-3.07s"><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><b class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></b></span>
+  <span class="matrix-stream" style="--column:57.69%;--size:16px;--opacity:0.46;--speed:7s;--delay:-0.64s"><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><b class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></b></span>
+  <span class="matrix-stream" style="--column:60.26%;--size:21px;--opacity:0.59;--speed:5s;--delay:-0.60s"><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.204s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></b></span>
+  <span class="matrix-stream" style="--column:62.82%;--size:12px;--opacity:0.3;--speed:9s;--delay:-0.52s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><b class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></b></span>
+  <span class="matrix-stream" style="--column:65.38%;--size:16px;--opacity:0.46;--speed:7s;--delay:-2.61s"><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><b class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></b></span>
+  <span class="matrix-stream" style="--column:67.95%;--size:21px;--opacity:0.59;--speed:5s;--delay:-2.20s"><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><b class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></b></span>
+  <span class="matrix-stream" style="--column:70.51%;--size:12px;--opacity:0.3;--speed:9s;--delay:-4.25s"><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><b class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></b></span>
+  <span class="matrix-stream" style="--column:73.08%;--size:16px;--opacity:0.46;--speed:7s;--delay:-1.73s"><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><b class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></b></span>
+  <span class="matrix-stream" style="--column:75.64%;--size:21px;--opacity:0.59;--speed:5s;--delay:-4.23s"><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><b class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></b></span>
+  <span class="matrix-stream" style="--column:78.21%;--size:12px;--opacity:0.3;--speed:9s;--delay:-0.62s"><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.204s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></b></span>
+  <span class="matrix-stream" style="--column:80.77%;--size:16px;--opacity:0.46;--speed:7s;--delay:-3.11s"><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><b class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></b></span>
+  <span class="matrix-stream" style="--column:83.33%;--size:21px;--opacity:0.59;--speed:5s;--delay:-3.29s"><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><b class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></b></span>
+  <span class="matrix-stream" style="--column:85.90%;--size:12px;--opacity:0.3;--speed:9s;--delay:-1.15s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><b class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></b></span>
+  <span class="matrix-stream" style="--column:88.46%;--size:16px;--opacity:0.46;--speed:7s;--delay:-6.23s"><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></b></span>
+  <span class="matrix-stream" style="--column:91.03%;--size:21px;--opacity:0.59;--speed:5s;--delay:-3.77s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><b class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></b></span>
+  <span class="matrix-stream" style="--column:93.59%;--size:12px;--opacity:0.3;--speed:9s;--delay:-4.78s"><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><b class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></b></span>
+  <span class="matrix-stream" style="--column:96.15%;--size:16px;--opacity:0.46;--speed:7s;--delay:-3.00s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><b class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></b></span>
+  <span class="matrix-stream" style="--column:98.72%;--size:21px;--opacity:0.59;--speed:5s;--delay:-3.83s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></b></span>
 </div>
 
-<!-- Main Section -->
-<div id="main" class="hidden">
-  <section class="min-h-screen flex flex-col items-center justify-center text-center px-4">
-    <div class="space-y-4">
-      <h1 class="text-4xl md:text-6xl glow font-bold">Business Promoter</h1>
-      <p class="text-xl glow">All‑in‑One Digital Marketing Expertise<br>Powered by 15+ Years of Innovation</p>
-      <button onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})" class="mt-6 px-6 py-3 bg-green-500 glow rounded">Explore Services</button>
+<main id="main">
+  <nav class="max-w-5xl mx-auto flex items-center justify-between gap-4 px-4 py-5" aria-label="Main navigation">
+    <a href="#main" class="font-bold text-teal-300">Business Promoter</a>
+    <a href="#contact" class="text-sm text-green-300 underline">Start an enquiry</a>
+  </nav>
+  <section class="matrix-hero max-w-5xl mx-auto px-4 py-14 md:py-24">
+    <div class="hero-copy">
+      <p class="text-green-300 mb-4">Business Promoter · Bengaluru</p>
+      <h1 class="matrix-title text-4xl md:text-6xl font-bold leading-tight">Automotive marketing and car upgrades</h1>
+      <p class="text-lg text-gray-300 mt-5">Get more enquiries for your business, or tell us which upgrade you have in mind for your car.</p>
+      <div class="flex flex-wrap gap-3 mt-8">
+        <a href="#contact" data-enquiry="Business marketing" class="enquiry-action rounded-lg bg-green-400 text-gray-950 font-bold px-5 py-3 text-center">Get More Leads</a>
+        <a href="#contact" data-enquiry="Car upgrades and detailing" class="enquiry-action rounded-lg border border-green-400 bg-gray-950 text-green-200 px-5 py-3 text-center">Get a Car Upgrade Quote</a>
+      </div>
     </div>
+    <aside class="matrix-panel" aria-label="Quick links">
+      <h2 class="text-green-300 font-bold">Explore Business Promoter</h2>
+      <a href="#services">Explore marketing services <span aria-hidden="true">↗</span></a>
+      <a href="#about">Meet Vishwanath <span aria-hidden="true">↗</span></a>
+      <a href="https://wa.me/917892611988">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
+    </aside>
   </section>
 
   <!-- Services -->
+  <div class="max-w-5xl mx-auto px-4"><label class="matrix-pause"><input id="matrix-pause" type="checkbox"> Pause background animation</label></div>
   <section id="services" class="py-20 px-4 max-w-5xl mx-auto">
     <h2 class="text-3xl glow mb-10 text-center">Our Services</h2>
     <div class="space-y-6">
@@ -224,25 +387,32 @@
     </div>
   </section>
 
-  <!-- Contact Form -->
-<section id="contact" class="py-20 px-4 max-w-md mx-auto">
-  <h2 class="text-3xl glow mb-6 text-center">Contact & Query Form</h2>
-  <form id="contactForm" class="space-y-4">
-    <input type="text" name="name" placeholder="Your Name" required class="w-full p-3 rounded bg-gray-800" />
-    <input type="email" name="email" placeholder="Your Email" required class="w-full p-3 rounded bg-gray-800" />
-    <textarea name="message" placeholder="Your Message" rows="4" required class="w-full p-3 rounded bg-gray-800"></textarea>
-    <button type="submit" class="w-full py-3 bg-green-500 glow rounded">Send Message</button>
-  </form>
-
-  <div id="thankYouMsg" class="hidden mt-6 text-green-400 text-center font-semibold pb-10">
-  ✅ Thank you for contacting us! You’ll be redirected shortly...
-</div>
-
-  <p class="mt-6 text-center text-sm text-gray-400">
-    📍 #19 Kannada Kasturi Road, T. Dasarahalli, 560057<br>
-    📧 writetous@businesspromoter.co.in<br>
-    📞 +91 7892611988
-  </p>
+  <section id="contact" class="py-16 px-4 max-w-2xl mx-auto scroll-mt-4">
+    <div class="rounded-2xl border border-teal-800 bg-gray-900 p-5 md:p-8">
+      <h2 class="text-3xl font-bold text-white mb-3">Start a WhatsApp enquiry</h2>
+      <p id="contact-help" class="text-gray-300 mb-6">Add a few details, then review and send your message in WhatsApp.</p>
+      <form id="contactForm" class="space-y-4" aria-describedby="contact-help" hidden>
+        <label class="block">What can we help you with?
+          <select name="topic" required class="w-full mt-2 p-3 rounded bg-gray-800 text-white">
+            <option value="">Choose an enquiry</option>
+            <option>Business marketing</option>
+            <option>Car upgrades and detailing</option>
+            <option>General enquiry</option>
+          </select>
+        </label>
+        <label class="block">Your name
+          <input type="text" name="name" autocomplete="name" maxlength="80" required class="w-full mt-2 p-3 rounded bg-gray-800 text-white" />
+        </label>
+        <label class="block"><span id="context-label">Business or vehicle details (optional)</span>
+          <input type="text" name="context" maxlength="160" class="w-full mt-2 p-3 rounded bg-gray-800 text-white" />
+        </label>
+        <label class="block">What do you need?
+          <textarea name="message" rows="4" maxlength="1000" required class="w-full mt-2 p-3 rounded bg-gray-800 text-white"></textarea>
+        </label>
+        <button type="submit" class="w-full p-3 rounded-lg bg-green-400 text-gray-950 font-bold">Continue to WhatsApp</button>
+      </form>
+      <a class="inline-block mt-5 text-green-300 underline" href="https://wa.me/917892611988">Open WhatsApp directly</a>
+    </div>
   </section>
 
   <!-- Social -->
@@ -254,61 +424,18 @@
     <a href="https://t.me/TheGramDaily" target="_blank" class="social-icon"><i class="fab fa-telegram"></i></a>
     <a href="https://youtube.com/@instathedaily" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
   </section>
-</div>
+</main>
 
 <!-- WhatsApp Button -->
-<a href="https://wa.me/917892611988" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg">
+<a href="https://wa.me/917892611988" aria-label="Chat with Business Promoter on WhatsApp" class="fixed bottom-6 right-6 z-20 bg-green-500 text-white p-4 rounded-full shadow-lg">
   <i class="fab fa-whatsapp fa-lg"></i>
 </a>
 
 <!-- Footer -->
-<footer class="py-6 text-center text-gray-500">© 2025 Business Promoter</footer>
+<footer class="py-6 text-center text-gray-500">© <span id="copyright-year">2026</span> Business Promoter</footer>
 
 <!-- Scripts -->
 <script>
-  const bootLines = [
-    "BIOS Version 4.0 - BusinessPromoterAI",
-    "Initializing System...",
-    "Detecting CPUs: 64-Core Neural Accelerator",
-    "RAM Detected: 2TB Quantum Memory",
-    "Loading Kernel: BusinessPromoterOS :: Ready",
-    "Launching Interface..."
-  ];
-  const terminal = document.querySelector('.terminal-lines');
-  let idx = 0;
-  function showLine() {
-    if (idx < bootLines.length) {
-      const p = document.createElement('p');
-      p.textContent = bootLines[idx++];
-      terminal.appendChild(p);
-      setTimeout(showLine, 700);
-    } else {
-      setTimeout(() => {
-        document.getElementById('boot').style.display = 'none';
-        document.getElementById('main').style.display = 'block';
-      }, 1000);
-    }
-  }
-
-  const canvas = document.getElementById('matrix');
-  const ctx = canvas.getContext('2d');
-  canvas.width = innerWidth;
-  canvas.height = innerHeight;
-  const cols = canvas.width / 20;
-  const arr = Array(Math.floor(cols)).fill(1);
-  function draw() {
-    ctx.fillStyle = 'rgba(0,10,20,0.05)';
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
-    ctx.fillStyle = '#00ff41';
-    ctx.font = '15pt monospace';
-    arr.forEach((y, i) => {
-      const text = String.fromCharCode(1e5 + Math.random() * 33);
-      const x = i * 20;
-      ctx.fillText(text, x, y * 20);
-      arr[i] = y * 20 > canvas.height && Math.random() > 0.975 ? 0 : y + 1;
-    });
-  }
-
   function toggleAccordion(btn) {
     const body = btn.nextElementSibling;
     const icon = btn.querySelector('i');
@@ -321,37 +448,54 @@
     }
   }
 
-  window.onload = () => {
-    showLine();
-    setInterval(draw, 75);
+  const form = document.getElementById("contactForm");
+  const topic = form.elements.namedItem("topic");
+  const contextLabel = document.getElementById("context-label");
+  const contextLabels = {
+    "Business marketing": "Business name and location (optional)",
+    "Car upgrades and detailing": "Car make, model, year and location (optional)"
   };
-</script>
-<script>
-  const form = document.getElementById('contactForm');
-  const thankYouMsg = document.getElementById('thankYouMsg');
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    const data = new FormData(form);
+  function updateContextLabel() {
+    contextLabel.textContent = contextLabels[topic.value] || "Business or vehicle details (optional)";
+  }
 
-    fetch("https://business-promoter-form-handler.onrender.com/submit", {
-      method: "POST",
-      body: data
-    })
-    .then(response => {
-      if (response.ok) {
-        form.style.display = "none";
-        thankYouMsg.classList.remove('hidden');
-        // Redirect to your Netlify home instead of /
-        setTimeout(() => window.location.href = "https://businesspromoter.co.in", 3000);
-      } else {
-        alert("Something went wrong. Please try again later.");
-      }
-    })
-    .catch(() => {
-      alert("Unable to send your message. Please try again shortly.");
+  topic.addEventListener("change", updateContextLabel);
+  document.querySelectorAll("[data-enquiry]").forEach(link => {
+    link.addEventListener("click", () => {
+      topic.value = link.dataset.enquiry;
+      updateContextLabel();
+      topic.focus({ preventScroll: true });
     });
   });
+
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const context = data.get("context").trim();
+    const message = [
+      "Hi Business Promoter, I have an enquiry.",
+      "Enquiry: " + topic.value,
+      "Name: " + data.get("name").trim(),
+      context ? "Details: " + context : "",
+      "Request: " + data.get("message").trim()
+    ].filter(Boolean).join("\n");
+    const chat = new URL(document.querySelector("#contact a").href);
+    chat.searchParams.set("text", message);
+    window.location.assign(chat.href);
+  });
+
+  form.hidden = false;
 </script>
+<script>
+(function () {
+  const year = document.getElementById('copyright-year');
+  function updateYear() { year.textContent = new Date().getFullYear(); }
+  updateYear();
+  setInterval(updateYear, 1000);
+  window.addEventListener('pageshow', updateYear);
+})();
+</script>
+
 </body>
 </html>
