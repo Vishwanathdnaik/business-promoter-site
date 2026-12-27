@@ -1,502 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Business Promoter | Automotive Marketing & Car Upgrade Enquiries</title>
-  <meta name="description" content="Business Promoter helps automotive businesses in Bengaluru attract customers. Enquire about marketing, car detailing or upgrades on WhatsApp." />
-  <style>
-*,*::before,*::after{box-sizing:border-box}h1,h2,p,ul,body{margin:0}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}button,input,select,textarea{border:0}button{background:transparent} [hidden]{display:none!important}.bg-gray-800{background:#1f2937}.bg-gray-900{background:#111827}.bg-gray-950{background:#030712}.bg-green-400{background:#4ade80}.bg-green-500{background:#22c55e}.block{display:block}.border{border:1px solid #475569}.border-gray-600{border-color:#4b5563}.border-green-400{border-color:#4ade80}.border-teal-800{border-color:#115e59}.bottom-6{bottom:1.5rem}.fixed{position:fixed}.flex{display:flex}.flex-wrap{flex-wrap:wrap}.font-bold{font-weight:700}.font-semibold{font-weight:600}.gap-3{gap:0.75rem}.gap-4{gap:1.0rem}.gap-6{gap:1.5rem}.grid{display:grid}.grid-cols-1{grid-template-columns:minmax(0,1fr)}.hover\:bg-gray-800:hover{background:#1f2937}.inline-block{display:inline-block}.items-center{align-items:center}.justify-between{justify-content:space-between}.leading-relaxed{line-height:1.65}.leading-tight{line-height:1.15}.list-disc{list-style:disc}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.mb-10{margin-bottom:2.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1.0rem}.mb-6{margin-bottom:1.5rem}@media(min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0,1fr))}}@media(min-width:768px){.md\:p-8{padding:2.0rem}}@media(min-width:768px){.md\:py-24{padding-block:6.0rem}}@media(min-width:768px){.md\:text-6xl{font-size:3.75rem}}.mt-2{margin-top:0.5rem}.mt-5{margin-top:1.25rem}.mt-8{margin-top:2.0rem}.mx-auto{margin-inline:auto}.p-3{padding:0.75rem}.p-4{padding:1.0rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.pl-5{padding-left:1.25rem}.px-4{padding-inline:1.0rem}.px-5{padding-inline:1.25rem}.py-10{padding-block:2.5rem}.py-14{padding-block:3.5rem}.py-16{padding-block:4.0rem}.py-20{padding-block:5.0rem}.py-3{padding-block:0.75rem}.py-5{padding-block:1.25rem}.py-6{padding-block:1.5rem}.relative{position:relative}.right-6{right:1.5rem}.rotate-180{transform:rotate(180deg)}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.scroll-mt-4{scroll-margin-top:1.0rem}.shadow-lg{box-shadow:0 10px 20px #0007}@media(min-width:640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0,1fr))}}.space-y-4>*+*{margin-top:1.0rem}.space-y-6>*+*{margin-top:1.5rem}.text-2xl{font-size:1.5rem}.text-3xl{font-size:1.875rem}.text-4xl{font-size:2.25rem}.text-base{font-size:1rem}.text-center{text-align:center}.text-gray-300{color:#d1d5db}.text-gray-400{color:#9ca3af}.text-gray-500{color:#6b7280}.text-gray-950{color:#030712}.text-green-200{color:#bbf7d0}.text-green-300{color:#86efac}.text-green-400{color:#4ade80}.text-left{text-align:left}.text-lg{font-size:1.125rem}.text-sm{font-size:0.875rem}.text-teal-300{color:#5eead4}.text-teal-400{color:#2dd4bf}.text-white{color:#fff}.text-xl{font-size:1.25rem}.transition{transition:all .2s}.transition-transform{transition:transform .3s}.underline{text-decoration:underline}.w-full{width:100%}.z-20{z-index:20}.fa-chevron-down::before{content:"⌄";font-style:normal}.fa-instagram::before{content:"IG";font-style:normal}.fa-facebook::before{content:"FB";font-style:normal}.fa-twitter::before{content:"X";font-style:normal}.fa-linkedin::before{content:"in";font-style:normal}.fa-telegram::before{content:"TG";font-style:normal}.fa-youtube::before{content:"YT";font-style:normal}.fa-whatsapp::before{content:"Chat";font-style:normal}
-
-    :focus-visible { outline: 2px solid #5eead4; outline-offset: 4px; }
-    body {
-      font-family: 'JetBrains Mono', monospace;
-      background-color: #0a0f13;
-      color: #cbd5e0;
-      overflow-x: hidden;
-    }
-    body { margin: 0; isolation: isolate; }
-    #matrix {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: -2;
-      pointer-events: none;
-    }
-    .matrix-hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1.25fr) minmax(15rem, .65fr);
-      align-items: center;
-      gap: 2.5rem;
-      min-height: 65vh;
-    }
-    .hero-copy {
-      background: radial-gradient(ellipse at 35% 45%, #060d0a 25%, transparent 75%);
-    }
-    .matrix-title {
-      color: #edfff4;
-      text-shadow: 0 0 34px #38ff8752;
-    }
-    .matrix-panel {
-      position: relative;
-      padding: 1.5rem;
-      border: 1px solid #48dc8580;
-      border-radius: 1rem;
-      background: linear-gradient(145deg, #11241bee, #050e0deb);
-      box-shadow: .7rem 1rem 0 #0b2018, 1.3rem 1.8rem 2.5rem #020905, inset 0 0 32px #33f48012;
-      transform: perspective(850px) rotateY(-10deg) rotateX(5deg);
-    }
-    .matrix-panel a {
-      display: block;
-      border-bottom: 1px solid #48dc853d;
-      padding: .85rem 0;
-      color: #cbf9dd;
-      transition: color .2s, padding-left .2s;
-    }
-    .matrix-panel a:hover { padding-left: .5rem; color: #61ff9d; }
-    .accordion-item { background: #0b1614ed; }
-    .enquiry-action { transition: transform .2s, box-shadow .2s; }
-    .enquiry-action:hover { transform: translateY(-3px); box-shadow: 0 8px 25px #36ff8538; }
-    @media (max-width: 760px) {
-      .matrix-hero { grid-template-columns: minmax(0, 1fr); min-height: auto; gap: 1.5rem; }
-      .matrix-panel { transform: none; box-shadow: .35rem .5rem 0 #0b2018; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .enquiry-action, .matrix-panel a { transition: none; }
-      .enquiry-action:hover { transform: none; }
-    }
-    .glow {
-      text-shadow: 0 0 8px #00ffea, 0 0 16px #00ffea;
-    }
-    .accordion-body {
-      overflow: hidden;
-      max-height: 0;
-      transition: max-height 0.5s ease;
-    }
-    .accordion-item:hover {
-      background-color: #14232e;
-    }
-    .social-icon {
-      margin: 0 8px;
-      transition: color 0.3s;
-    }
-    .social-icon:hover {
-      color: #00ffea;
-    }
-    img:hover {
-      filter: brightness(1.1) saturate(1.2);
-    }
-  
-    #matrix { overflow: hidden; }
-    .matrix-stream {
-      position: absolute;
-      top: 0;
-      left: var(--column);
-      color: #27fb79;
-      white-space: pre;
-      font: 600 var(--size)/1.25 monospace;
-      text-align: center;
-      text-shadow: 0 0 8px #29f67780;
-      opacity: var(--opacity);
-      animation: matrix-fall var(--speed) linear var(--delay) infinite;
-    }
-    .matrix-stream b { color: #ddffe6; text-shadow: 0 0 9px #56ffa0; }
-
-    .matrix-digit { display: block; }
-    .matrix-digit::before {
-      content: var(--initial-digit);
-      animation: matrix-count .65s steps(1, end) var(--digit-delay) infinite;
-    }
-    @keyframes matrix-count {
-      0% { content: "0"; }
-      10% { content: "1"; }
-      20% { content: "2"; }
-      30% { content: "3"; }
-      40% { content: "4"; }
-      50% { content: "5"; }
-      60% { content: "6"; }
-      70% { content: "7"; }
-      80% { content: "8"; }
-      90% { content: "9"; }
-      100% { content: "0"; }
-    }
-
-    @keyframes matrix-fall {
-      from { transform: translateY(-100%); }
-      to { transform: translateY(100vh); }
-    }
-    .matrix-pause {
-      display: flex;
-      align-items: center;
-      gap: .5rem;
-      color: #a5d9b8;
-      font-size: .8rem;
-    }
-    body:has(#matrix-pause:checked) .matrix-stream,
-    body:has(#matrix-pause:checked) .matrix-digit::before { animation-play-state: paused; }
-    @media (max-width: 600px) {
-      .matrix-stream:nth-child(2n) { display: none; }
-    }
-  </style>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#020805">
+<title>Business Promoter | The Matrix OS</title>
+<meta name="description" content="Business Promoter helps Bengaluru businesses solve digital challenges with digital marketing, SEO, AI automation, web development, branding and technology consulting.">
+<link rel="canonical" href="https://businesspromoter.co.in/">
+<meta property="og:title" content="Business Promoter — The Matrix OS">
+<meta property="og:description" content="Your business. Our intelligence. Limitless possibilities.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"Business Promoter",
+  "url":"https://businesspromoter.co.in/",
+  "description":"Digital marketing, technology and business growth solutions for individuals, entrepreneurs and businesses in Bengaluru.",
+  "telephone":"+917892611988",
+  "areaServed":{"@type":"City","name":"Bengaluru"},
+  "sameAs":["https://www.instagram.com/businesspromoter.co.in/","https://www.facebook.com/share/16sJwkEv42/","https://x.com/vishwanathnaikd","https://www.linkedin.com/in/vishwanath-d-64015523"]
+}
+</script>
 <style>
-#bp-boot{position:fixed;inset:0;z-index:2147483647;background:#000;color:#00ff41;display:flex;align-items:center;justify-content:center;padding:24px;font:14px/1.65 "JetBrains Mono",monospace;}
-#bp-boot-lines{width:max-content;max-width:100%;}
-#bp-boot-lines p{margin:0;overflow-wrap:anywhere;}
-#bp-boot-lines p+p{margin-top:8px;}
+:root{--bg:#020805;--panel:#07140d;--panel2:#0b1d12;--green:#20ff78;--green2:#00bd58;--mint:#c8ffdc;--cyan:#5df6e6;--muted:#91ad9b;--line:#1b5131;--white:#effff4;--shadow:0 18px 60px #0009}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}#rain{position:fixed;inset:0;width:100%;height:100%;z-index:-2;opacity:.24;pointer-events:none}.veil{position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 20%,#06351c55,transparent 55%),linear-gradient(#020805cc,#020805ee)}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}.topbar{position:sticky;top:0;z-index:30;background:#020805d9;backdrop-filter:blur(16px);border-bottom:1px solid #16472b}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.07em}.brand-mark{width:34px;height:34px;border:1px solid var(--green);border-radius:9px;display:grid;place-items:center;color:var(--green);box-shadow:0 0 22px #00ff7840;font-family:monospace}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.2em;font-weight:600}.navlinks{display:flex;align-items:center;gap:22px;color:#c0d9c9;font-size:13px}.navlinks a:hover{color:var(--green)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:9px;border:1px solid var(--green);font-weight:750;font-size:13px;transition:.2s}.btn.primary{background:var(--green);color:#001b0b;box-shadow:0 0 24px #00ff7830}.btn.ghost{background:#06140c;color:var(--mint)}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px #00ff7825}.mobile-menu{display:none}.hero{min-height:660px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:52px;padding:84px 0 76px}.eyebrow{display:inline-flex;gap:9px;align-items:center;border:1px solid #1c7040;border-radius:99px;padding:7px 12px;color:var(--green);font-size:10px;letter-spacing:.16em;text-transform:uppercase;background:#05200f88}.pulse{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}h1{font-size:clamp(42px,6vw,76px);line-height:.99;letter-spacing:-.055em;margin:23px 0 20px;font-weight:850}.glow{color:var(--green);text-shadow:0 0 28px #00ff7840}.hero p{font-size:17px;color:#b3cdbd;max-width:620px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.micro{font-size:11px;color:#759583;margin-top:22px}.console{border:1px solid #287347;border-radius:18px;background:linear-gradient(145deg,#0b2114ed,#030a06f2);box-shadow:0 0 0 5px #0b251633,0 24px 80px #000b,inset 0 0 45px #00ff780a;overflow:hidden;transform:perspective(1000px) rotateY(-4deg)}.console-head{display:flex;align-items:center;justify-content:space-between;padding:14px 17px;border-bottom:1px solid #1a5130;color:#83b998;font:11px ui-monospace,monospace}.dots{display:flex;gap:5px}.dots i{width:7px;height:7px;border-radius:50%;background:#1c7c42}.console-body{padding:22px;font:12px/2 ui-monospace,monospace;color:#6ce99a;min-height:300px}.console-body strong{color:#d9ffe4}.console-status{border-top:1px solid #1a5130;padding:13px 18px;display:flex;justify-content:space-between;color:#9cc9aa;font-size:10px}.section{padding:88px 0}.section-head{max-width:720px;margin:0 auto 38px;text-align:center}.kicker{font:11px ui-monospace,monospace;color:var(--green);letter-spacing:.18em;text-transform:uppercase}.section h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.04em;line-height:1.08;margin:12px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#0a1b10ed,#061009ed);border:1px solid #17482b;border-radius:15px;padding:23px;box-shadow:var(--shadow)}.card:hover{border-color:#2bbd65;transform:translateY(-3px);transition:.2s}.iconbox{width:42px;height:42px;border:1px solid #237044;border-radius:11px;display:grid;place-items:center;color:var(--green);font-size:20px;background:#092114;margin-bottom:18px}.card h3{margin:0 0 8px;font-size:18px}.card p{color:#9db7a6;font-size:13px;margin:0}.card .tag{display:inline-block;color:#74d99a;font-size:10px;margin-top:16px;letter-spacing:.08em}.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.feature-list{display:grid;gap:13px;margin-top:23px}.feature{display:flex;gap:12px;align-items:flex-start;color:#b9d2c2;font-size:14px}.check{color:var(--green);font-weight:900}.scanner{background:linear-gradient(145deg,#0b2114,#061009);border:1px solid #267144;border-radius:18px;padding:25px;box-shadow:var(--shadow)}.scanner label{display:block;color:#a9c8b5;font-size:12px;margin:15px 0 7px}.scanner select,.scanner textarea,.scanner input{width:100%;background:#020a05;border:1px solid #245b38;border-radius:9px;padding:12px;color:#eafff0;outline:none}.scanner select:focus,.scanner textarea:focus,.scanner input:focus{border-color:var(--green)}.scanner textarea{min-height:86px;resize:vertical}.result{display:none;margin-top:16px;border:1px solid #287346;border-radius:10px;padding:14px;background:#03140a;color:#c7f9d6;font-size:13px}.result.show{display:block}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{padding:18px;border-top:2px solid var(--green);background:#07150c;border-radius:0 0 12px 12px}.step b{color:var(--green);font:12px ui-monospace,monospace}.step h3{font-size:15px;margin:9px 0 4px}.step p{font-size:12px;color:var(--muted);margin:0}.profile{display:flex;gap:22px;align-items:center;border:1px solid #1b5131;background:#07150c;border-radius:16px;padding:24px}.avatar{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:#0c2a18;border:1px solid var(--green);color:var(--green);font:800 23px ui-monospace,monospace;flex:none}.profile p{margin:5px 0 0;color:var(--muted);font-size:13px}.cta{border:1px solid #2b7948;background:radial-gradient(ellipse at 50% 0,#0c3a1f,#06120a 65%);border-radius:20px;padding:42px;text-align:center;box-shadow:var(--shadow)}.cta h2{font-size:clamp(30px,4vw,48px);margin:10px 0}.cta p{color:#b3cdbd;max-width:650px;margin:0 auto 23px}.footer{border-top:1px solid #17452b;padding:28px 0 38px;color:#789684;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.social{display:flex;gap:15px}.boot{position:fixed;inset:0;background:#000;z-index:100;display:flex;align-items:center;justify-content:center;padding:25px;font:13px/2 ui-monospace,monospace;color:#00ff65;transition:opacity .7s}.boot.hide{opacity:0;pointer-events:none}.boot-inner{width:min(650px,100%)}.boot-title{color:#caffd9;margin-bottom:12px}.boot-line{opacity:0;animation:appear .2s forwards}.boot-line:nth-child(2){animation-delay:.25s}.boot-line:nth-child(3){animation-delay:.75s}.boot-line:nth-child(4){animation-delay:1.25s}.boot-line:nth-child(5){animation-delay:1.75s}.boot-line:nth-child(6){animation-delay:2.25s}@keyframes appear{to{opacity:1}}.wa{position:fixed;right:20px;bottom:20px;z-index:40;background:#20d66b;color:#00230d;border-radius:50px;padding:13px 18px;font-weight:800;box-shadow:0 8px 30px #00ff7840;font-size:13px}.pill{border:1px solid #24643b;border-radius:99px;padding:5px 9px;color:#85d9a2;font-size:10px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:32px;padding-top:60px}.console{transform:none}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}.mobile-menu{display:inline-flex}.split{grid-template-columns:1fr}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.nav{height:62px}.hero{min-height:unset;padding:58px 0}.hero p{font-size:15px}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.section{padding:65px 0}.profile{align-items:flex-start}.cta{padding:28px 18px}.console-body{min-height:250px}.wa{right:12px;bottom:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
 </style>
 </head>
-<body class="relative">
-<div id="bp-boot"><div id="bp-boot-lines"><p>BIOS Version 4.0 - BusinessPromoterAI</p></div></div>
-<script>
-(function(){
-const screen=document.getElementById('bp-boot'), terminal=document.getElementById('bp-boot-lines');
-const lines=['Initializing System...','Detecting CPUs: 64-Core Neural Accelerator','RAM Detected: 2TB Quantum Memory','Loading Kernel: BusinessPromoterOS :: Ready','Launching Interface...'];
-let i=0; const oldOverflow=document.body.style.overflow; document.body.style.overflow='hidden';
-function finish(){screen.remove();document.body.style.overflow=oldOverflow;}
-function next(){if(i<lines.length){const p=document.createElement('p');p.textContent=lines[i++];terminal.appendChild(p);setTimeout(next,700);}else{setTimeout(finish,1000);}}
-setTimeout(next,700);
-})();
-</script>
-<noscript><style>#bp-boot{display:none}</style></noscript>
-
-<div id="matrix" aria-hidden="true">
-  <span class="matrix-stream" style="--column:1.28%;--size:12px;--opacity:0.3;--speed:9s;--delay:-4.63s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.547s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.204s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></b></span>
-  <span class="matrix-stream" style="--column:3.85%;--size:16px;--opacity:0.46;--speed:7s;--delay:-3.44s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><b class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></b></span>
-  <span class="matrix-stream" style="--column:6.41%;--size:21px;--opacity:0.59;--speed:5s;--delay:-0.71s"><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><b class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></b></span>
-  <span class="matrix-stream" style="--column:8.97%;--size:12px;--opacity:0.3;--speed:9s;--delay:-5.00s"><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><b class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></b></span>
-  <span class="matrix-stream" style="--column:11.54%;--size:16px;--opacity:0.46;--speed:7s;--delay:-0.16s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><b class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></b></span>
-  <span class="matrix-stream" style="--column:14.10%;--size:21px;--opacity:0.59;--speed:5s;--delay:-4.51s"><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.547s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><b class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></b></span>
-  <span class="matrix-stream" style="--column:16.67%;--size:12px;--opacity:0.3;--speed:9s;--delay:-3.24s"><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></b></span>
-  <span class="matrix-stream" style="--column:19.23%;--size:16px;--opacity:0.46;--speed:7s;--delay:-6.99s"><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><b class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></b></span>
-  <span class="matrix-stream" style="--column:21.79%;--size:21px;--opacity:0.59;--speed:5s;--delay:-3.16s"><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><b class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></b></span>
-  <span class="matrix-stream" style="--column:24.36%;--size:12px;--opacity:0.3;--speed:9s;--delay:-7.46s"><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><b class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></b></span>
-  <span class="matrix-stream" style="--column:26.92%;--size:16px;--opacity:0.46;--speed:7s;--delay:-5.44s"><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><b class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></b></span>
-  <span class="matrix-stream" style="--column:29.49%;--size:21px;--opacity:0.59;--speed:5s;--delay:-1.71s"><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><b class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.204s"></b></span>
-  <span class="matrix-stream" style="--column:32.05%;--size:12px;--opacity:0.3;--speed:9s;--delay:-8.17s"><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><b class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></b></span>
-  <span class="matrix-stream" style="--column:34.62%;--size:16px;--opacity:0.46;--speed:7s;--delay:-2.66s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><b class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></b></span>
-  <span class="matrix-stream" style="--column:37.18%;--size:21px;--opacity:0.59;--speed:5s;--delay:-1.52s"><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><b class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></b></span>
-  <span class="matrix-stream" style="--column:39.74%;--size:12px;--opacity:0.3;--speed:9s;--delay:-2.86s"><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><b class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></b></span>
-  <span class="matrix-stream" style="--column:42.31%;--size:16px;--opacity:0.46;--speed:7s;--delay:-3.97s"><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><b class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></b></span>
-  <span class="matrix-stream" style="--column:44.87%;--size:21px;--opacity:0.59;--speed:5s;--delay:-3.69s"><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.547s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><b class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></b></span>
-  <span class="matrix-stream" style="--column:47.44%;--size:12px;--opacity:0.3;--speed:9s;--delay:-3.19s"><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><b class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></b></span>
-  <span class="matrix-stream" style="--column:50.00%;--size:16px;--opacity:0.46;--speed:7s;--delay:-2.37s"><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><b class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></b></span>
-  <span class="matrix-stream" style="--column:52.56%;--size:21px;--opacity:0.59;--speed:5s;--delay:-4.90s"><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.204s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><b class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></b></span>
-  <span class="matrix-stream" style="--column:55.13%;--size:12px;--opacity:0.3;--speed:9s;--delay:-3.07s"><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><b class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></b></span>
-  <span class="matrix-stream" style="--column:57.69%;--size:16px;--opacity:0.46;--speed:7s;--delay:-0.64s"><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><b class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></b></span>
-  <span class="matrix-stream" style="--column:60.26%;--size:21px;--opacity:0.59;--speed:5s;--delay:-0.60s"><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.204s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></b></span>
-  <span class="matrix-stream" style="--column:62.82%;--size:12px;--opacity:0.3;--speed:9s;--delay:-0.52s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><b class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></b></span>
-  <span class="matrix-stream" style="--column:65.38%;--size:16px;--opacity:0.46;--speed:7s;--delay:-2.61s"><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><b class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></b></span>
-  <span class="matrix-stream" style="--column:67.95%;--size:21px;--opacity:0.59;--speed:5s;--delay:-2.20s"><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><b class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></b></span>
-  <span class="matrix-stream" style="--column:70.51%;--size:12px;--opacity:0.3;--speed:9s;--delay:-4.25s"><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><b class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></b></span>
-  <span class="matrix-stream" style="--column:73.08%;--size:16px;--opacity:0.46;--speed:7s;--delay:-1.73s"><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><b class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></b></span>
-  <span class="matrix-stream" style="--column:75.64%;--size:21px;--opacity:0.59;--speed:5s;--delay:-4.23s"><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><b class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></b></span>
-  <span class="matrix-stream" style="--column:78.21%;--size:12px;--opacity:0.3;--speed:9s;--delay:-0.62s"><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.204s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></b></span>
-  <span class="matrix-stream" style="--column:80.77%;--size:16px;--opacity:0.46;--speed:7s;--delay:-3.11s"><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.213s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.260s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.000s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><b class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.157s"></b></span>
-  <span class="matrix-stream" style="--column:83.33%;--size:21px;--opacity:0.59;--speed:5s;--delay:-3.29s"><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.325s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.065s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.027s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><b class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></b></span>
-  <span class="matrix-stream" style="--column:85.90%;--size:12px;--opacity:0.3;--speed:9s;--delay:-1.15s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.529s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.092s"></span><b class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></b></span>
-  <span class="matrix-stream" style="--column:88.46%;--size:16px;--opacity:0.46;--speed:7s;--delay:-6.23s"><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.399s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.083s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.343s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></b></span>
-  <span class="matrix-stream" style="--column:91.03%;--size:21px;--opacity:0.59;--speed:5s;--delay:-3.77s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.417s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.585s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.148s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.130s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><b class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></b></span>
-  <span class="matrix-stream" style="--column:93.59%;--size:12px;--opacity:0.3;--speed:9s;--delay:-4.78s"><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.455s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.482s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.603s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.352s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><b class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.594s"></b></span>
-  <span class="matrix-stream" style="--column:96.15%;--size:16px;--opacity:0.46;--speed:7s;--delay:-3.00s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'1';--digit-delay:-0.074s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.473s"></span><span class="matrix-digit" style="--initial-digit:'9';--digit-delay:-0.612s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.520s"></span><span class="matrix-digit" style="--initial-digit:'2';--digit-delay:-0.139s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.278s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.222s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><b class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.009s"></b></span>
-  <span class="matrix-stream" style="--column:98.72%;--size:21px;--opacity:0.59;--speed:5s;--delay:-3.83s"><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.269s"></span><span class="matrix-digit" style="--initial-digit:'8';--digit-delay:-0.538s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.390s"></span><span class="matrix-digit" style="--initial-digit:'5';--digit-delay:-0.334s"></span><span class="matrix-digit" style="--initial-digit:'0';--digit-delay:-0.018s"></span><span class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></span><span class="matrix-digit" style="--initial-digit:'3';--digit-delay:-0.195s"></span><span class="matrix-digit" style="--initial-digit:'7';--digit-delay:-0.464s"></span><span class="matrix-digit" style="--initial-digit:'6';--digit-delay:-0.408s"></span><b class="matrix-digit" style="--initial-digit:'4';--digit-delay:-0.287s"></b></span>
-</div>
-
-<main id="main">
-  <nav class="max-w-5xl mx-auto flex items-center justify-between gap-4 px-4 py-5" aria-label="Main navigation">
-    <a href="#main" class="font-bold text-teal-300">Business Promoter</a>
-    <a href="#contact" class="text-sm text-green-300 underline">Start an enquiry</a>
-  </nav>
-  <section class="matrix-hero max-w-5xl mx-auto px-4 py-14 md:py-24">
-    <div class="hero-copy">
-      <p class="text-green-300 mb-4">Business Promoter · Bengaluru</p>
-      <p class="text-green-300 mb-4">LIMITLESS — By Technology, Powered by Vision.</p>
-      <h1 class="matrix-title text-4xl md:text-6xl font-bold leading-tight">Automotive marketing and car upgrades</h1>
-      <p class="text-lg text-gray-300 mt-5">Get more enquiries for your business, or tell us which upgrade you have in mind for your car.</p>
-      <div class="flex flex-wrap gap-3 mt-8">
-        <a href="#contact" data-enquiry="Business marketing" class="enquiry-action rounded-lg bg-green-400 text-gray-950 font-bold px-5 py-3 text-center">Get More Leads</a>
-        <a href="#contact" data-enquiry="Car upgrades and detailing" class="enquiry-action rounded-lg border border-green-400 bg-gray-950 text-green-200 px-5 py-3 text-center">Get a Car Upgrade Quote</a>
-      </div>
-    </div>
-    <aside class="matrix-panel" aria-label="Quick links">
-      <h2 class="text-green-300 font-bold">Explore Business Promoter</h2>
-      <a href="#services">Explore marketing services <span aria-hidden="true">↗</span></a>
-      <a href="#about">Meet Vishwanath <span aria-hidden="true">↗</span></a>
-      <a href="https://wa.me/917892611988">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
-    </aside>
-  </section>
-
-  <!-- Services -->
-  <div class="max-w-5xl mx-auto px-4"><label class="matrix-pause"><input id="matrix-pause" type="checkbox"> Pause background animation</label></div>
-  <section id="services" class="py-20 px-4 max-w-5xl mx-auto">
-    <h2 class="text-3xl glow mb-10 text-center">Our Services</h2>
-    <div class="space-y-6">
-      <!-- SEO & Strategy -->
-      <div class="accordion-item p-4 border border-gray-600 rounded">
-        <button onclick="toggleAccordion(this)" class="w-full text-left text-teal-400 text-xl flex justify-between items-center">
-          📊 SEO & Strategy <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div class="accordion-body mt-2 text-sm text-gray-400">
-          <ul class="list-disc pl-5">
-            <li>Advanced SEO (On-Page, Off-Page, Technical)</li>
-            <li>Competitor Analysis & Keyword Planning</li>
-            <li>Google My Business Ranking</li>
-            <li>Growth Roadmaps & Funnel Strategy</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Performance Marketing -->
-      <div class="accordion-item p-4 border border-gray-600 rounded">
-        <button onclick="toggleAccordion(this)" class="w-full text-left text-teal-400 text-xl flex justify-between items-center">
-          💰 Performance Marketing <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div class="accordion-body mt-2 text-sm text-gray-400">
-          <ul class="list-disc pl-5">
-            <li>Google Ads & YouTube Campaigns</li>
-            <li>Meta Ads (Facebook, Instagram)</li>
-            <li>Lead Generation & Retargeting</li>
-            <li>Affiliate and Influencer Campaigns</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Messaging Automation -->
-      <div class="accordion-item p-4 border border-gray-600 rounded">
-        <button onclick="toggleAccordion(this)" class="w-full text-left text-teal-400 text-xl flex justify-between items-center">
-          📱 Social & Messaging Automation <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div class="accordion-body mt-2 text-sm text-gray-400">
-          <ul class="list-disc pl-5">
-            <li>Social Media Management</li>
-            <li>WhatsApp & Telegram Bots</li>
-            <li>Broadcast Campaigns</li>
-            <li>Audience Engagement Funnels</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Creative & Branding -->
-      <div class="accordion-item p-4 border border-gray-600 rounded">
-        <button onclick="toggleAccordion(this)" class="w-full text-left text-teal-400 text-xl flex justify-between items-center">
-          🎥 Creative & Branding <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div class="accordion-body mt-2 text-sm text-gray-400">
-          <ul class="list-disc pl-5">
-            <li>Logo & Brand Kit Design</li>
-            <li>Promo Video & AI Reel Generation</li>
-            <li>Motion Graphics & Shorts Editing</li>
-            <li>Thumbnail, Posters & Templates</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Web & App Dev -->
-      <div class="accordion-item p-4 border border-gray-600 rounded">
-        <button onclick="toggleAccordion(this)" class="w-full text-left text-teal-400 text-xl flex justify-between items-center">
-          🌐 Web & App Development <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div class="accordion-body mt-2 text-sm text-gray-400">
-          <ul class="list-disc pl-5">
-            <li>Responsive Websites & Portfolios</li>
-            <li>E-Commerce, Odoo, WordPress, Custom Apps</li>
-            <li>Hosting & CDN Setup (Cloudflare, Netlify)</li>
-            <li>Landing Pages with Lead Forms</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Marketplaces -->
-      <div class="accordion-item p-4 border border-gray-600 rounded">
-        <button onclick="toggleAccordion(this)" class="w-full text-left text-teal-400 text-xl flex justify-between items-center">
-          📦 Marketplace & Listing Services <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div class="accordion-body mt-2 text-sm text-gray-400">
-          <ul class="list-disc pl-5">
-            <li>JustDial, IndiaMART, Sulekha Listings</li>
-            <li>Amazon, Flipkart Seller Setup</li>
-            <li>Zomato, Swiggy Business Integration</li>
-            <li>Local SEO & Google Map Ranking</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Analytics -->
-      <div class="accordion-item p-4 border border-gray-600 rounded">
-        <button onclick="toggleAccordion(this)" class="w-full text-left text-teal-400 text-xl flex justify-between items-center">
-          📈 Analytics & Automation <i class="fas fa-chevron-down transition-transform duration-300"></i>
-        </button>
-        <div class="accordion-body mt-2 text-sm text-gray-400">
-          <ul class="list-disc pl-5">
-            <li>Google Analytics 4, Tag Manager, Heatmaps</li>
-            <li>CRM Automation & Email Flows</li>
-            <li>Lead Scoring & Conversion Tracking</li>
-            <li>AI Tools for Productivity</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-<!-- Industries We Serve -->
-<section id="industries" class="py-20 px-4 max-w-6xl mx-auto">
-  <h2 class="text-3xl glow mb-10 text-center">Industries We Serve</h2>
-  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 text-center text-sm">
-    <div class="p-6 border border-gray-600 rounded hover:bg-gray-800 transition">
-      🏘️ <strong class="block mt-2">Real Estate</strong>
-      Projects, Listings, Lead Funnels, Virtual Tours
-    </div>
-    <div class="p-6 border border-gray-600 rounded hover:bg-gray-800 transition">
-      🏫 <strong class="block mt-2">Education</strong>
-      Institutes, Online Courses, Lead Nurture, CRM
-    </div>
-    <div class="p-6 border border-gray-600 rounded hover:bg-gray-800 transition">
-      🚗 <strong class="block mt-2">Automobiles</strong>
-      Dealership Ads, Lead Generation, Automation
-    </div>
-    <div class="p-6 border border-gray-600 rounded hover:bg-gray-800 transition">
-      🛒 <strong class="block mt-2">E-Commerce</strong>
-      Product SEO, WhatsApp Carts, Affiliate Automation
-    </div>
-    <div class="p-6 border border-gray-600 rounded hover:bg-gray-800 transition">
-      🎥 <strong class="block mt-2">Media & Creators</strong>
-      Branding, Shorts, Reels, Channel Growth
-    </div>
-    <div class="p-6 border border-gray-600 rounded hover:bg-gray-800 transition">
-      🏢 <strong class="block mt-2">Startups & Corporates</strong>
-      Full-stack Digital Marketing OS for Scale
-    </div>
-  </div>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas><div class="veil"></div>
+<div class="boot" id="boot"><div class="boot-inner"><div class="boot-title">BUSINESS PROMOTER AI // BIOS 4.0</div><div class="boot-line">Initializing BusinessPromoterOS...</div><div class="boot-line">Loading digital intelligence modules...</div><div class="boot-line">Connecting growth protocols...</div><div class="boot-line">AI interface: READY</div><div class="boot-line">Welcome. Your next move starts here_</div></div></div>
+<header class="topbar"><div class="wrap nav"><a class="brand" href="#home"><span class="brand-mark">BP</span><span>BUSINESS PROMOTER<small>THE MATRIX OS</small></span></a><nav class="navlinks"><a href="#solutions">Solutions</a><a href="#scanner">Business scanner</a><a href="#process">How it works</a><a href="#architect">The Architect</a></nav><a class="btn primary" href="#scanner">Start diagnosis ↗</a></div></header>
+<main id="home">
+<section class="wrap hero">
+<div><span class="eyebrow"><i class="pulse"></i> Digital intelligence system · Bengaluru</span><h1>WAKE UP YOUR<br><span class="glow">BUSINESS.</span></h1><p>Your business has possibilities. We connect strategy, technology, marketing and AI to turn digital challenges into practical next steps.</p><div class="hero-actions"><a class="btn primary" href="#scanner">Initialize business scan ↗</a><a class="btn ghost" href="#solutions">Explore the system</a></div><div class="micro">LIMITLESS — BY TECHNOLOGY, POWERED BY VISION.</div></div>
+<div class="console"><div class="console-head"><span>BP://MATRIX/CORE</span><span class="dots"><i></i><i></i><i></i></span><span>SESSION ACTIVE</span></div><div class="console-body"><div>&gt; <strong>BUSINESS PROMOTER OS</strong></div><div>&gt; Loading intelligence layer...</div><div>&gt; Mapping digital opportunities...</div><div>&gt; Marketing systems ........ <strong>READY</strong></div><div>&gt; AI & automation .......... <strong>READY</strong></div><div>&gt; Web & technology .......... <strong>READY</strong></div><div>&gt; Growth protocol ........... <strong>STANDBY</strong></div><br><div style="color:#caffd9">Your challenge is the input.</div><div style="color:#caffd9">A practical solution is the output.</div><div style="animation:blink 1s steps(2) infinite">_</div></div><div class="console-status"><span>● SYSTEM ONLINE</span><span>ENCRYPTED SESSION · DEMO</span></div></div>
 </section>
-  <!-- About -->
-  <section id="about" class="py-20 px-4 max-w-4xl mx-auto">
-    <h2 class="text-3xl glow mb-6 text-center">Meet The Processor</h2>
-    <div class="text-gray-300 text-base space-y-4 leading-relaxed">
-      <p>
-        At the heart of <span class="glow font-semibold">Business Promoter</span> is <strong>“The Processor”</strong> — a strategist forged by decades of data, media, and machine precision. Known offline as <strong>Vishwanath</strong>, he holds a <em>Master’s in Electronic Media & Electronics</em> with a specialization in <em>Journalism</em> — but online, he’s the architect behind full-stack digital evolution.
-      </p>
-      <p>
-        With over <strong>15 years of cross-industry command</strong> — from IT, Media, and Real Estate to Education and Digital Marketing — The Processor doesn't just manage campaigns. He engineers growth systems.
-      </p>
-      <p>
-        From <strong>lead engines</strong> and <strong>affiliate monetization</strong> to <strong>AI-generated content</strong> and <strong>automated CRM funnels</strong> — every line of strategy is optimized, every click is calculated.
-      </p>
-      <p class="text-green-400 font-semibold text-lg">
-        Business Promoter isn’t a service — it’s a protocol.<br>
-        Built for scale. Tuned for trust. Powered by precision. Built for growth.
-      </p>
-    </div>
-  </section>
-
-  <section id="contact" class="py-16 px-4 max-w-2xl mx-auto scroll-mt-4">
-    <div class="rounded-2xl border border-teal-800 bg-gray-900 p-5 md:p-8">
-      <h2 class="text-3xl font-bold text-white mb-3">Start a WhatsApp enquiry</h2>
-      <p id="contact-help" class="text-gray-300 mb-6">Add a few details, then review and send your message in WhatsApp.</p>
-      <form id="contactForm" class="space-y-4" aria-describedby="contact-help" hidden>
-        <label class="block">What can we help you with?
-          <select name="topic" required class="w-full mt-2 p-3 rounded bg-gray-800 text-white">
-            <option value="">Choose an enquiry</option>
-            <option>Business marketing</option>
-            <option>Car upgrades and detailing</option>
-            <option>General enquiry</option>
-          </select>
-        </label>
-        <label class="block">Your name
-          <input type="text" name="name" autocomplete="name" maxlength="80" required class="w-full mt-2 p-3 rounded bg-gray-800 text-white" />
-        </label>
-        <label class="block"><span id="context-label">Business or vehicle details (optional)</span>
-          <input type="text" name="context" maxlength="160" class="w-full mt-2 p-3 rounded bg-gray-800 text-white" />
-        </label>
-        <label class="block">What do you need?
-          <textarea name="message" rows="4" maxlength="1000" required class="w-full mt-2 p-3 rounded bg-gray-800 text-white"></textarea>
-        </label>
-        <button type="submit" class="w-full p-3 rounded-lg bg-green-400 text-gray-950 font-bold">Continue to WhatsApp</button>
-      </form>
-      <a class="inline-block mt-5 text-green-300 underline" href="https://wa.me/917892611988">Open WhatsApp directly</a>
-    </div>
-  </section>
-
-  <!-- Social -->
-  <section class="py-10 text-center text-2xl">
-    <a href="https://www.instagram.com/instathedaily" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
-    <a href="https://www.facebook.com/share/16sJwkEv42/" target="_blank" class="social-icon"><i class="fab fa-facebook"></i></a>
-    <a href="https://x.com/vishwanathnaikd" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
-    <a href="https://www.linkedin.com/in/vishwanath-d-64015523" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
-    <a href="https://t.me/TheGramDaily" target="_blank" class="social-icon"><i class="fab fa-telegram"></i></a>
-    <a href="https://youtube.com/@instathedaily" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
-  </section>
+<section class="section" id="solutions"><div class="wrap"><div class="section-head"><div class="kicker">The solution network</div><h2>One command centre.<br><span class="glow">Multiple ways forward.</span></h2><p>From getting discovered online to building the systems behind your business, explore the areas where Business Promoter can help.</p></div>
+<div class="grid">
+<article class="card"><div class="iconbox">⌕</div><h3>Search intelligence</h3><p>SEO, Local SEO, Google Business Profile optimization, AEO and GEO strategy to strengthen search discovery.</p><span class="tag">DISCOVERABILITY</span></article>
+<article class="card"><div class="iconbox">↗</div><h3>Growth & performance</h3><p>Google Ads, Meta Ads, lead generation, campaign strategy and conversion-focused digital marketing.</p><span class="tag">CUSTOMER ACQUISITION</span></article>
+<article class="card"><div class="iconbox">⌘</div><h3>AI & automation</h3><p>Practical AI workflows, WhatsApp automation, CRM processes and productivity systems.</p><span class="tag">INTELLIGENT WORKFLOWS</span></article>
+<article class="card"><div class="iconbox">⌬</div><h3>Web & app technology</h3><p>Business websites, landing pages, e-commerce, app concepts, hosting and technical troubleshooting.</p><span class="tag">DIGITAL INFRASTRUCTURE</span></article>
+<article class="card"><div class="iconbox">◈</div><h3>Brand & creative studio</h3><p>Brand identity, graphic design, social content, reels, video production and editing.</p><span class="tag">CREATIVE SYSTEMS</span></article>
+<article class="card"><div class="iconbox">◎</div><h3>Digital helpdesk</h3><p>Guidance for online business setup, platform issues, digital tools, integrations and technology decisions.</p><span class="tag">PROBLEM SOLVING</span></article>
+</div></div></section>
+<section class="section" id="scanner"><div class="wrap split"><div><div class="kicker">Interactive business scanner</div><h2>What do you need to <span class="glow">solve?</span></h2><p style="color:var(--muted)">Choose the closest match and describe your situation. The scanner will prepare a clear enquiry for a consultation. It does not pretend to run an AI audit or generate unsupported business forecasts.</p><div class="feature-list"><div class="feature"><span class="check">✓</span><span>Choose a challenge or opportunity.</span></div><div class="feature"><span class="check">✓</span><span>Share a few details about your requirement.</span></div><div class="feature"><span class="check">✓</span><span>Send the enquiry directly to Business Promoter on WhatsApp.</span></div></div></div>
+<div class="scanner"><span class="pill">BP DIAGNOSTIC · INTERACTIVE</span><form id="scanForm"><label for="need">Select your requirement</label><select id="need" required><option value="">Choose a business challenge</option><option>Get more customers and leads</option><option>Improve Google / Maps visibility</option><option>Build or repair a website</option><option>AI automation and WhatsApp systems</option><option>Social media and advertising</option><option>Branding, design or video production</option><option>Technical or digital troubleshooting</option><option>Personal digital consultation</option></select><label for="sector">Business / industry (optional)</label><input id="sector" placeholder="e.g. retail, real estate, services"><label for="challenge">Briefly describe what you need</label><textarea id="challenge" placeholder="Tell us what is happening and what outcome you want..."></textarea><label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Your name" required><label for="area">Your location</label><input id="area" placeholder="e.g. Bengaluru" value="Bengaluru"><button class="btn primary" style="width:100%;margin-top:18px" type="submit">Prepare my WhatsApp enquiry ↗</button></form><div class="result" id="scanResult" role="status"></div></div></div></section>
+<section class="section" id="process"><div class="wrap"><div class="section-head"><div class="kicker">Growth protocol</div><h2>From problem to <span class="glow">next action.</span></h2><p>A simple, transparent process designed around your actual requirement.</p></div><div class="steps"><div class="step"><b>01 / INPUT</b><h3>Tell us the challenge</h3><p>Explain your business goal or digital problem.</p></div><div class="step"><b>02 / ANALYSE</b><h3>Understand the need</h3><p>We review the requirement and discuss practical options.</p></div><div class="step"><b>03 / DESIGN</b><h3>Plan the solution</h3><p>Agree on scope, deliverables, timelines and budget.</p></div><div class="step"><b>04 / EXECUTE</b><h3>Build and improve</h3><p>Implement, measure and refine the agreed work.</p></div></div></div></section>
+<section class="section" id="faq"><div class="wrap"><div class="section-head"><div class="kicker">Knowledge base</div><h2>Frequently asked <span class="glow">questions.</span></h2><p>Clear answers to common digital business questions.</p></div><div class="grid">
+<article class="card"><h3>What does Business Promoter do?</h3><p>Business Promoter offers digital marketing, search optimization, lead generation, web development, AI automation, branding and technology consultation.</p></article>
+<article class="card"><h3>Where do you provide services?</h3><p>Business Promoter serves customers across Bengaluru through online consultation and on-site appointments by arrangement.</p></article>
+<article class="card"><h3>Can you help with Google Business Profile?</h3><p>Yes. Services include profile optimization, local SEO guidance, business information improvements and visibility strategy.</p></article>
+<article class="card"><h3>Do you provide AI and automation solutions?</h3><p>Yes. We help plan practical AI workflows, WhatsApp processes, CRM automation and productivity systems based on business needs.</p></article>
+<article class="card"><h3>Can you build or repair a website?</h3><p>Website services include responsive business websites, landing pages, e-commerce support, hosting guidance and technical troubleshooting.</p></article>
+<article class="card"><h3>How do I get a consultation?</h3><p>Use the business scanner or WhatsApp link to describe your requirement. We will discuss scope, feasibility, timing and budget.</p></article>
+</div></div></section>
+<section class="section" id="architect"><div class="wrap"><div class="section-head"><div class="kicker">The Architect</div><h2>Strategy guided by <span class="glow">experience.</span></h2></div><div class="profile"><div class="avatar">VN</div><div><h3 style="margin:0">Vishwanath Naik D</h3><p>Digital marketing, media and technology professional. Business Promoter connects strategy with practical digital execution for individuals, entrepreneurs and businesses.</p><p style="color:#69d994;margin-top:9px">Bengaluru · Online consultation · On-site appointments by arrangement</p></div></div></div></section>
+<section class="section"><div class="wrap"><div class="cta"><div class="kicker">Your next move</div><h2>ENTER THE <span class="glow">BUSINESS MATRIX.</span></h2><p>Tell us what you want to build, improve or fix. Start a conversation with Business Promoter and map your next practical step.</p><a class="btn primary" href="https://wa.me/917892611988?text=Hi%20Business%20Promoter%2C%20I%20would%20like%20to%20discuss%20a%20digital%20business%20requirement.">Connect on WhatsApp ↗</a></div></div></section>
 </main>
-
-<!-- WhatsApp Button -->
-<a href="https://wa.me/917892611988" aria-label="Chat with Business Promoter on WhatsApp" class="fixed bottom-6 right-6 z-20 bg-green-500 text-white p-4 rounded-full shadow-lg">
-  <i class="fab fa-whatsapp fa-lg"></i>
-</a>
-
-<!-- Footer -->
-<footer class="py-6 text-center text-gray-500">© <span id="copyright-year">2026</span> Business Promoter</footer>
-
-<!-- Scripts -->
+<footer class="footer"><div class="wrap footer-row"><div>© <span id="year"></span> Business Promoter · The Matrix OS<br><span style="color:#53715e">LIMITLESS — BY TECHNOLOGY, POWERED BY VISION.</span></div><div class="social"><a href="https://www.instagram.com/businesspromoter.co.in/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/share/16sJwkEv42/" target="_blank" rel="noopener">Facebook</a><a href="https://x.com/vishwanathnaikd" target="_blank" rel="noopener">X</a><a href="https://www.linkedin.com/in/vishwanath-d-64015523" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/@instathedaily" target="_blank" rel="noopener">YouTube</a></div></div></footer>
+<a class="wa" href="https://wa.me/917892611988" target="_blank" rel="noopener">WhatsApp ↗</a>
 <script>
-  function toggleAccordion(btn) {
-    const body = btn.nextElementSibling;
-    const icon = btn.querySelector('i');
-    const isOpen = body.style.maxHeight && body.style.maxHeight !== "0px";
-    document.querySelectorAll('.accordion-body').forEach(el => el.style.maxHeight = "0px");
-    document.querySelectorAll('.accordion-item i').forEach(i => i.classList.remove("rotate-180"));
-    if (!isOpen) {
-      body.style.maxHeight = body.scrollHeight + "px";
-      icon.classList.add("rotate-180");
-    }
-  }
-
-  const form = document.getElementById("contactForm");
-  const topic = form.elements.namedItem("topic");
-  const contextLabel = document.getElementById("context-label");
-  const contextLabels = {
-    "Business marketing": "Business name and location (optional)",
-    "Car upgrades and detailing": "Car make, model, year and location (optional)"
-  };
-
-  function updateContextLabel() {
-    contextLabel.textContent = contextLabels[topic.value] || "Business or vehicle details (optional)";
-  }
-
-  topic.addEventListener("change", updateContextLabel);
-  document.querySelectorAll("[data-enquiry]").forEach(link => {
-    link.addEventListener("click", () => {
-      topic.value = link.dataset.enquiry;
-      updateContextLabel();
-      topic.focus({ preventScroll: true });
-    });
-  });
-
-  form.addEventListener("submit", event => {
-    event.preventDefault();
-    const data = new FormData(form);
-    const context = data.get("context").trim();
-    const message = [
-      "Hi Business Promoter, I have an enquiry.",
-      "Enquiry: " + topic.value,
-      "Name: " + data.get("name").trim(),
-      context ? "Details: " + context : "",
-      "Request: " + data.get("message").trim()
-    ].filter(Boolean).join("\n");
-    const chat = new URL(document.querySelector("#contact a").href);
-    chat.searchParams.set("text", message);
-    window.location.assign(chat.href);
-  });
-
-  form.hidden = false;
+(()=>{const canvas=document.getElementById('rain'),ctx=canvas.getContext('2d');let w,h,cols,drops;function resize(){w=canvas.width=innerWidth;h=canvas.height=innerHeight;cols=Math.ceil(w/18);drops=Array(cols).fill(0).map(()=>Math.random()*-80)}addEventListener('resize',resize);resize();const chars='0123456789';function draw(){ctx.fillStyle='rgba(2,8,5,.12)';ctx.fillRect(0,0,w,h);ctx.font='13px monospace';for(let i=0;i<cols;i++){let t=chars[Math.floor(Math.random()*chars.length)];ctx.fillStyle=Math.random()>.94?'#d2ffe0':'#16a85a';ctx.fillText(t,i*18,drops[i]*18);if(drops[i]*18>h&&Math.random()>.975)drops[i]=0;drops[i]+=.65+Math.random()*.6}requestAnimationFrame(draw)}draw();})();
+document.getElementById('year').textContent=new Date().getFullYear();
+setTimeout(()=>document.getElementById('boot').classList.add('hide'),3400);
+document.getElementById('scanForm').addEventListener('submit',e=>{e.preventDefault();const need=document.getElementById('need').value,sector=document.getElementById('sector').value.trim(),challenge=document.getElementById('challenge').value.trim(),name=document.getElementById('name').value.trim(),area=document.getElementById('area').value.trim();const msg=['Hi Business Promoter, I would like to discuss a digital solution.','Name: '+name,'Requirement: '+need,sector?'Business / Industry: '+sector:'',challenge?'Details: '+challenge:'',area?'Location: '+area:''].filter(Boolean).join('\\n');const url='https://wa.me/917892611988?text='+encodeURIComponent(msg);const r=document.getElementById('scanResult');r.classList.add('show');r.textContent='Your enquiry is ready. Opening WhatsApp so you can review and send it.';window.open(url,'_blank','noopener');});
 </script>
-<script>
-(function () {
-  const year = document.getElementById('copyright-year');
-  function updateYear() { year.textContent = new Date().getFullYear(); }
-  updateYear();
-  setInterval(updateYear, 1000);
-  window.addEventListener('pageshow', updateYear);
-})();
-</script>
-
-</body>
-</html>
+</body></html>
